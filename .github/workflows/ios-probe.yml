@@ -10,7 +10,8 @@ permissions:
   contents: read
 jobs:
   probe:
-    runs-on: macos-15
+    runs-on: macos-15-intel
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - name: Build ARM64 iOS diagnostic (not the game)
