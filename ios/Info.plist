@@ -6,8 +6,8 @@
 <key>CFBundleName</key><string>GOW3Probe</string>
 <key>CFBundleDisplayName</key><string>GOW3 Mobile Probe</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleShortVersionString</key><string>0.1.0</string>
-<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>0.2.0</string>
+<key>CFBundleVersion</key><string>2</string>
 <key>CFBundleSupportedPlatforms</key><array><string>iPhoneOS</string></array>
 <key>MinimumOSVersion</key><string>15.0</string>
 <key>LSRequiresIPhoneOS</key><true/>

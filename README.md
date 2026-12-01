@@ -1,4 +1,4 @@
-# GOW3 Mobile — Alpha 0.1
+# GOW3 Mobile — Alpha 0.2
 
 Projeto experimental independente de compatibilidade para God of War III Remastered. Não afiliado à Sony ou Santa Monica Studio. Nenhum arquivo do jogo é incluído.
 
@@ -21,3 +21,6 @@ Abra Actions > iOS Metal Probe > Run workflow, selecione main. Após sucesso, ba
 5. Somente depois de execução comprovada, distribuir o runtime iOS conforme licenças.
 
 Créditos do runtime de referência: erickmendes22 / Daedalus Emulator, zFitness, R-V-L, FelipePrado0, shadPS4 e demais colaboradores conforme README e LICENSE originais. Código de terceiros não foi copiado neste commit.
+
+## Alpha 0.2
+[Leitura de arquivos e auditoria AOT](docs/alpha-02.md). O aplicativo agora permite selecionar uma pasta de jogo e verifica cabeçalhos/metadados; ainda não executa o jogo.
